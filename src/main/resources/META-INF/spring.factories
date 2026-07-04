@@ -1,0 +1,2 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=/
+ru.savinov.common_logging_starter.LoggingAutoConfiguration
